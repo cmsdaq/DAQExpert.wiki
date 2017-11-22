@@ -1,1 +1,1 @@
-External notification API
+main wiki page
